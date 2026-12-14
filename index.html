@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>studywithchom · Học tiếng Hàn mỗi ngày</title>
+  <meta name="description" content="Không gian học tiếng Hàn của cô và trò. Soạn bài từ vựng, học với thẻ ghi nhớ và luyện tập mỗi ngày cùng studywithchom.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232d50d7'/%3E%3Cpath d='M46 18a20 20 0 1 0 0 28' fill='none' stroke='white' stroke-width='7'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="classroom.css">
+  <link rel="stylesheet" href="experience.css">
+</head>
+<body>
+<a class="skip-link" href="#app">Đến nội dung chính</a>
+<div class="layout">
+  <aside class="sidebar">
+    <a href="#home" class="brand" id="brand" data-view="home" aria-label="studywithchom — Trang chủ">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M24 9a10 10 0 1 0 0 14"/></svg></span>
+      <span><strong>studywith<span>chom</span></strong><small>Tiếng Hàn, mỗi ngày.</small></span>
+    </a>
+    <div class="sidebar-label">Không gian học tập</div>
+    <nav id="nav" aria-label="Điều hướng chính">
+      <button data-view="home" class="active"><span data-icon="home"></span><span>Tổng quan</span></button>
+      <button data-view="library"><span data-icon="spark"></span><span>Học cùng AI</span></button><button data-view="assignments"><span data-icon="book"></span><span>Bài cô giao</span></button>
+      <button data-view="games"><span data-icon="game"></span><span>Luyện tập</span></button>
+      <button data-view="review"><span data-icon="review"></span><span>Ôn tập của tôi</span></button>
+      <button data-view="teacher" id="teacher-nav" hidden><span data-icon="class"></span><span>Góc giáo viên</span></button>
+      <button data-view="classes" id="classes-nav" hidden><span data-icon="users"></span><span>Quản lý lớp</span></button><button data-view="ai"><span data-icon="spark"></span><span>Trợ lý soạn bài</span></button>
+    </nav>
+    <div class="side-promo"><span lang="ko">하루 한 걸음.</span><strong>Mỗi ngày, một bước nhỏ.</strong><p>Hôm nay học thêm một từ,<br>ngày mai hiểu thêm một chút.</p><span class="promo-line" aria-hidden="true"></span></div>
+    <div class="side-lower"><span class="status-dot"></span><span id="connection-label">Đang kết nối</span></div>
+  </aside>
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="breadcrumb"><span class="header-brand">studywithchom</span><span class="crumb-divider" aria-hidden="true">/</span><strong id="crumb">Tổng quan</strong></div>
+      <div class="header-right"><span id="role-chip" class="role-chip">Chào bạn</span><button id="refresh-btn" class="iconbtn" aria-label="Làm mới dữ liệu" title="Làm mới dữ liệu"><span data-icon="refresh"></span></button><button id="account-btn" class="iconbtn account-avatar" aria-label="Tài khoản" title="Tài khoản"><span data-icon="user"></span></button></div>
+    </header>
+    <div id="class-context" class="class-context" hidden></div>
+    <main id="app" tabindex="-1"><div class="loading" role="status">Đang mở không gian học của bạn…</div></main>
+    <footer><span>studywithchom</span><span>Học từng chút. Tiến từng ngày.</span><a href="credits.html">Nguồn ảnh</a></footer>
+  </div>
+</div>
+<div id="toast-area" role="status" aria-live="polite"></div>
+<nav class="mobile-nav" aria-label="Điều hướng trên điện thoại">
+ <button data-view="home"><span data-icon="home"></span><small>Tổng quan</small></button>
+ <button data-view="library"><span data-icon="spark"></span><small>Tự học</small></button>
+ <button data-view="assignments"><span data-icon="book"></span><small>Bài cô giao</small></button>
+ <button data-view="games" id="games-mobile"><span data-icon="game"></span><small>Luyện tập</small></button>
+ <button data-view="teacher" id="teacher-mobile" hidden><span data-icon="class"></span><small>Giáo viên</small></button>
+ <button data-view="account"><span data-icon="user"></span><small>Tài khoản</small></button>
+</nav>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="seoul1a-samples.js"></script>
+<script src="catalog.js"></script>
+<script src="experience.js"></script>
+<script src="library.js"></script>
+<script src="classroom.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
